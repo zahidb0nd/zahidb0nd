@@ -40,6 +40,19 @@ Building fast, thoughtfully designed web apps, AI-powered tools, and offline-fir
 
 ---
 
+### 🧪 Original Labs & DevTools
+
+| Tool | What makes it different | Stack |
+| :--- | :--- | :--- |
+| **[SQL Time Machine](https://github.com/zahidb0nd/sql-time-machine)** | Scrub backward & forward through logical SQL execution order (`FROM` → `JOIN` → `WHERE` → `GROUP BY` → `HAVING` → `SELECT` → `ORDER BY` → `LIMIT`) and watch every row survive or die. | JavaScript, HTML, CSS, Node Tests |
+| **[Regex Autopsy](https://github.com/zahidb0nd/regex-autopsy)** | Static ReDoS catastrophic backtracking detector, plain-English token compiler, sample attack trigger hints & complexity curve visualizer. | JavaScript, SVG, Node Tests |
+| **[Commit Radiology](https://github.com/zahidb0nd/commit-radiology)** | Zero-dependency Git forensics CLI exposing churn hotspots, hidden temporal coupling, bus factor, knowledge silos & a 7×24 commit heatmap (terminal + HTML X-ray). | Python 3, Git, HTML/CSS |
+| **[soundscape-sh](https://github.com/zahidb0nd/soundscape-sh)** | Procedural ambient audio synthesizer (rain, café murmur, deep space drone, vinyl crackle, server fan, binaural beats) built purely from math — zero audio files. | Python 3, DSP, WAV |
+| **[Tab Graveyard](https://github.com/zahidb0nd/tab-graveyard)** | Browser tab archaeology lab with an interactive stratigraphy canvas (`Fresh` / `Dusty` / `Relic` / `Fossil`), RAM & switch-tax estimates, and Markdown burial export. | JavaScript, Canvas API |
+| **[Prompt Diff Lab](https://github.com/zahidb0nd/prompt-diff-lab)** | Zero-API-key prompt engineering workbench with word-level LCS diff, prompt-injection linter, multi-model cost estimator & `{{variable}}` preview. | JavaScript, HTML, CSS |
+
+---
+
 ### 🛠 Tech Stack
 
 **Frontend**  

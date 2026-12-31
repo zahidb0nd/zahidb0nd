@@ -19,9 +19,9 @@ Building fast, thoughtfully designed web apps, AI-powered tools, and offline-fir
 
 | Project | What it does | Stack | Links |
 | :--- | :--- | :--- | :--- |
-| **[Amadeus GDS Simulator](https://github.com/zahidb0nd/amadeus-gds-simulator)** | Full-stack simulator replicating Amadeus GDS cryptic commands — availability search, PNR creation, fare pricing, ticketing & cancellations. | Next.js 15, TypeScript, MongoDB, Jest, Playwright | [Live Demo](https://amadeus-gds-simulator.vercel.app) |
+| **[Amadeus GDS Simulator](https://github.com/zahidb0nd/amadeus-gds-simulator)** | Full-stack simulator replicating Amadeus GDS cryptic commands - availability search, PNR creation, fare pricing, ticketing & cancellations. | Next.js 15, TypeScript, MongoDB, Jest, Playwright | [Live Demo](https://amadeus-gds-simulator.vercel.app) |
 | **[CodeTutor (`ai-coding-tutor`)](https://github.com/zahidb0nd/ai-coding-tutor)** | AI-powered coding challenge platform with lazy-loaded Monaco Editor and real-time SSE streaming feedback via Groq (Llama 3.3 70B). | React 19, Vite, Node.js, Express, Prisma, MongoDB | [Live Demo](https://codetutor-app.vercel.app/) |
-| **[Notecraft Android](https://github.com/zahidb0nd/notecraft-android)** | Offline-first, privacy-focused Android note-taking app with FTS4 search, WorkManager sync & Biometric / AES-256-GCM encryption. *(Private repo — ask for walkthrough)* | Kotlin, Jetpack Compose, Material 3, Room, Hilt | *In Development* |
+| **[Notecraft Android](https://github.com/zahidb0nd/notecraft-android)** | Offline-first, privacy-focused Android note-taking app with FTS4 search, WorkManager sync & Biometric / AES-256-GCM encryption. *(Private repo, ask for walkthrough)* | Kotlin, Jetpack Compose, Material 3, Room, Hilt | *In Development* |
 | **[MapLeads](https://github.com/zahidb0nd/mapLeads)** | Local business lead generator with interactive maps to discover nearby businesses without websites. | React, Vite, Leaflet, PocketBase, Express | [Live Demo](https://mapleads-lime.vercel.app) |
 | **[Hussain Cattery](https://github.com/zahidb0nd/cat-website)** | Mobile-first Next.js 16 PWA showcase for a WCF & FCI registered cattery with GPU-accelerated motion & Vitest coverage. | Next.js 16, TypeScript, Tailwind CSS v4, Framer Motion | [Live Demo](https://cat-website-nine.vercel.app) |
 | **[Real-Time ASL Translator](https://github.com/zahidb0nd/ASL)** | Computer vision app translating American Sign Language (A–Z) in real time with NLTK word/sentence suggestions. | Python, OpenCV, MediaPipe, scikit-learn, Streamlit | [Live Demo](https://asl-gold.vercel.app) |
@@ -29,12 +29,12 @@ Building fast, thoughtfully designed web apps, AI-powered tools, and offline-fir
 <details>
 <summary><b>More Projects & Client Builds</b></summary>
 
-- **[Garden Coffee & Tea Centre](https://github.com/zahidb0nd/garden-cofee)** — Heritage-inspired website & product catalogue powered by Next.js 16, Sanity CMS & Framer Motion · [Live](https://garden-coffee-sandy.vercel.app)
-- **[Zahid Digital Studio](https://github.com/zahidb0nd/zahid.studio)** — Web design studio site built with Next.js 16, Three.js, GSAP & shadcn/ui
-- **[Garage Log](https://github.com/zahidb0nd/garage-log)** — Vehicle maintenance tracker built with React 19, TypeScript, Supabase & Recharts
-- **[Beanlore](https://github.com/zahidb0nd/Beanlore)** — Coffee shop landing page & digital storefront built with React 19, Vite & Tailwind CSS v4 · [Live](https://beanlore-ten.vercel.app)
-- **[Task Manager (`frontend-intern-assignment`)](https://github.com/zahidb0nd/frontend-intern-assignment)** — Full-stack MERN task manager with JWT auth & Postman collection
-- **[Job Recruitment API (`Edureka-project`)](https://github.com/zahidb0nd/Edureka-project)** — Express 5 + MongoDB REST API with JWT & bcryptjs authentication
+- **[Garden Coffee & Tea Centre](https://github.com/zahidb0nd/garden-cofee)** - Heritage-inspired website & product catalogue powered by Next.js 16, Sanity CMS & Framer Motion · [Live](https://garden-coffee-sandy.vercel.app)
+- **[Zahid Digital Studio](https://github.com/zahidb0nd/zahid.studio)** - Web design studio site built with Next.js 16, Three.js, GSAP & shadcn/ui
+- **[Garage Log](https://github.com/zahidb0nd/garage-log)** - Vehicle maintenance tracker built with React 19, TypeScript, Supabase & Recharts
+- **[Beanlore](https://github.com/zahidb0nd/Beanlore)** - Coffee shop landing page & digital storefront built with React 19, Vite & Tailwind CSS v4 · [Live](https://beanlore-ten.vercel.app)
+- **[Task Manager (`frontend-intern-assignment`)](https://github.com/zahidb0nd/frontend-intern-assignment)** - Full-stack MERN task manager with JWT auth & Postman collection
+- **[Job Recruitment API (`Edureka-project`)](https://github.com/zahidb0nd/Edureka-project)** - Express 5 + MongoDB REST API with JWT & bcryptjs authentication
 
 </details>
 
@@ -47,7 +47,7 @@ Building fast, thoughtfully designed web apps, AI-powered tools, and offline-fir
 | **[SQL Time Machine](https://github.com/zahidb0nd/sql-time-machine)** | Scrub backward & forward through logical SQL execution order (`FROM` → `JOIN` → `WHERE` → `GROUP BY` → `HAVING` → `SELECT` → `ORDER BY` → `LIMIT`) and watch every row survive or die. | JavaScript, HTML, CSS, Node Tests |
 | **[Regex Autopsy](https://github.com/zahidb0nd/regex-autopsy)** | Static ReDoS catastrophic backtracking detector, plain-English token compiler, sample attack trigger hints & complexity curve visualizer. | JavaScript, SVG, Node Tests |
 | **[Commit Radiology](https://github.com/zahidb0nd/commit-radiology)** | Zero-dependency Git forensics CLI exposing churn hotspots, hidden temporal coupling, bus factor, knowledge silos & a 7×24 commit heatmap (terminal + HTML X-ray). | Python 3, Git, HTML/CSS |
-| **[soundscape-sh](https://github.com/zahidb0nd/soundscape-sh)** | Procedural ambient audio synthesizer (rain, café murmur, deep space drone, vinyl crackle, server fan, binaural beats) built purely from math — zero audio files. | Python 3, DSP, WAV |
+| **[soundscape-sh](https://github.com/zahidb0nd/soundscape-sh)** | Procedural ambient audio synthesizer (rain, café murmur, deep space drone, vinyl crackle, server fan, binaural beats) built purely from math with zero audio files. | Python 3, DSP, WAV |
 | **[Tab Graveyard](https://github.com/zahidb0nd/tab-graveyard)** | Browser tab archaeology lab with an interactive stratigraphy canvas (`Fresh` / `Dusty` / `Relic` / `Fossil`), RAM & switch-tax estimates, and Markdown burial export. | JavaScript, Canvas API |
 | **[Prompt Diff Lab](https://github.com/zahidb0nd/prompt-diff-lab)** | Zero-API-key prompt engineering workbench with word-level LCS diff, prompt-injection linter, multi-model cost estimator & `{{variable}}` preview. | JavaScript, HTML, CSS |
 
